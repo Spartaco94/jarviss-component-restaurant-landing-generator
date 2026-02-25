@@ -1,0 +1,16 @@
+{
+    "restaurantName": "Sapori di Casa",
+    "benefits": [
+        {
+            "title": "Ingredienti Freschi",
+            "description": "Solo ingredienti locali e di stagione",
+            "icon_suggestion": "leaf"
+        }
+    ],
+    "faq": [
+        {
+            "question": "Dove siete ubicati?",
+            "answer": "Nel cuore di Milano"
+        }
+    ]
+}
